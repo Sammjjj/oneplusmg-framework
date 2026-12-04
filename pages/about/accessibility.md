@@ -1,5 +1,7 @@
 ---
 title: Accessibility
+sidebar: about
+hide_sidebar: false
 ---
 
 We appreciate people have different preferences and abilities when using websites. We have tried to make the site easy to use and understand, no matter what technology or browsing method you are using. For example, you should be able to:
@@ -20,7 +22,7 @@ The website is a community effort, so unfortunately we do not have the resources
   * [The W3C Web Accessibility Initiative checklist](https://www.w3.org/WAI/test-evaluate/preliminary/)
   * [The British government accessibility checklist](https://www.gov.uk/government/publications/doing-a-basic-accessibility-check-if-you-cant-do-a-detailed-one/doing-a-basic-accessibility-check-if-you-cant-do-a-detailed-one)
   * [The Web Content Accessibility Guidelines](https://www.w3.org/TR/WCAG21/)
-  * [AccessibilityTest.org](https://accessibilitytest.org), which runs several online accessibility checkers at once.
+  * [W3C Web Accessibility Evaluation Tools List](https://www.w3.org/WAI/test-evaluate/tools/list/), which helps you find tools for checking website accessibility.
 
 The website was last tested on 7 September 2023.
 

@@ -1,6 +1,8 @@
 ---
 title: National genomic plans
 description: Introduction to national genomic plans
+sidebar: framework2
+hide_sidebar: false
 ---
 
 <span class="flag-icon ms-2 shadow-sm flag-icon-ie"></span> [National Strategy for Accelerating Genetic and Genomic Medicine in Ireland](https://www.hse.ie/eng/about/who/strategic-programmes-office-overview/national-strategy-for-accelerating-genetic-and-genomic-medicine-in-ireland/national-strategy-for-accelerating-genetic-and-genomic-medicine-in-ireland.pdf)

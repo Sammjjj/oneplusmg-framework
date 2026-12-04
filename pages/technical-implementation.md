@@ -1,6 +1,8 @@
 ---
 title: Technical implementation
 description: Introduction to technical implementation
+sidebar: framework2
+hide_sidebar: false
 ---
 
 <span class="flag-icon ms-2 shadow-sm flag-icon-se"></span> [Swedish Starter Kit implementation documentation](https://github.com/GenomicDataInfrastructure/starter-kit-se-deployment-notes/tree/docs/initial-documentation)

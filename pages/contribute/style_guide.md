@@ -2,7 +2,7 @@
 title: Style guide
 ---
 
-In general, we follow the European Commission's [Web Writing Style Guide](https://wikis.ec.europa.eu/display/WEBGUIDE/02.+Web+writing+guidelines) and the more detailed [English Style Guide](https://commission.europa.eu/system/files/2022-12/styleguide_english_dgt_en.pdf). Below are the points that you might find most useful, though, and that relate particularly to the 1+MG Framework.
+In general, we follow the European Commission's [Web Writing Style Guide](https://wikis.ec.europa.eu/display/WEBGUIDE/02.+Web+writing+guidelines) and the more detailed [English Style Guide](https://knowledge-centre-translation-interpretation.ec.europa.eu/sites/default/files/ckeditor5-files/styleguide_english_dgt_en.pdf). Below are the points that you might find most useful, though, and that relate particularly to the 1+MG Framework.
 
 ## General style and tone
   * Keep the tone friendly rather than formal, and use "you". Imagine you were explaining something verbally to someone - how would you say it?
@@ -72,4 +72,4 @@ In general, we follow the European Commission's [Web Writing Style Guide](https:
 
 
 ## How to suggest amendments or additions to this style guide
-[Open a new issue](https://github.com/GenomicDataInfrastructure/oneplusmg-framework/issues) on GitHub or email [tf-toolkit@elixir-europe.org](mailto:framework@elixir-europe.org). See also the [contribute page](how_to_contribute).
+Email proposed amendments to [framework@elixir-europe.org](mailto:framework@elixir-europe.org). See the [submission instructions]({{ '/editorial_guidelines' | relative_url }}#contribution-methods).

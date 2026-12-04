@@ -1,5 +1,7 @@
 ---
 title: How to use the Framework
+sidebar: about
+hide_sidebar: false
 ---
 
 The Framework is the collection of outputs from the 1+MG-related projects and their national implementations. All content of this page are subject to the <a href="{{ '/code-of-conduct' | relative_url }}">1+MG Framework Code of Conduct</a>
@@ -43,11 +45,3 @@ If you are new to the 1+MG Framework and you want to understand how to use or im
 ### About
 This section explains the concept of the 1+MG Framework, how to interact with it and the <a href="{{ '/editorial_guidelines' | relative_url }}">editorial guidlines</a>. 
 
-
-
-
-**We are still working on the content for this page.** If you are interested in adding to the page, then:
-
-[Feel free to contribute](how_to_contribute){: class="btn btn-primary btn-lg rounded-pill"}
-
-This is a community-driven website, so contributions are welcome! You will, of course, be listed as a contributor on the page.

@@ -1,5 +1,5 @@
-title: 1+MG Framework
-title_url: /index
+title: Framework application
+title_url: /application-of-the-framework
 subitems:
   - title: Use cases
     image_url: /assets/img/section-icons/use-case.svg
@@ -16,13 +16,13 @@ subitems:
         url: /infectious-diseases
       - title: "Population genomics"
         url: /population-genomics    
-  - title: External Alignment
+  - title: External alignment
     url: /ehds-data-lifecycle
     description: Outlining how the elements of the 1+MG Framework align with the European Health Data Space User Journey and Data Life Cycle
     image_url: /assets/img/section-icons/user-journey.svg
   - title: National implementation
     image_url: /assets/img/section-icons/nation.svg
     url: /national-implementation
-    description: Find pointers to country specific information resources and national research data management practices
+    description: Find national plans, implementation examples, training and ELSI resources by country.
 
 

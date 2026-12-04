@@ -1,0 +1,239 @@
+# Local catalogue additions pending inclusion in the shared source export.
+# Keep the generated resources.yml separate so regeneration preserves these entries.
+
+- resource_id: national-mirror-groups-overview
+  include_in_library: true
+  record_status: Provisional
+  featured: false
+  title: "Analysis and assessment of mirror groups"
+  deliverable_number: D6.6
+  short_description: "Overview of the national groups that support implementation of the 1+MG Framework."
+  framework_topics:
+  - national-implementation
+  audiences:
+  - national-coordinators
+  resource_type: report
+  source_or_publisher: B1MG
+  resource_status: To be confirmed
+  access_url_1: https://zenodo.org/record/5018535
+  provenance_page: /national-implementation
+  last_checked: '2026-12-04'
+- resource_id: national-mirror-groups-guiding-principles
+  include_in_library: true
+  record_status: Provisional
+  featured: false
+  title: "Guiding principles and best practices examples for mirror groups"
+  deliverable_number: D6.7
+  short_description: "Guidance on the role and work of National Mirror Groups."
+  framework_topics:
+  - national-implementation
+  audiences:
+  - national-coordinators
+  resource_type: guidance
+  source_or_publisher: B1MG
+  resource_status: To be confirmed
+  access_url_1: https://zenodo.org/records/10058201
+  provenance_page: /national-implementation
+  last_checked: '2026-12-04'
+- resource_id: estonia-gdi-node
+  include_in_library: true
+  record_status: Provisional
+  featured: false
+  title: "GDI Estonia"
+  short_description: "Website of the Estonian Genomic Data Infrastructure node."
+  framework_topics:
+  - national-implementation
+  audiences:
+  - national-coordinators
+  resource_type: implementation-resource
+  source_or_publisher: GDI Estonia
+  resource_status: To be confirmed
+  access_url_1: https://gdi.ut.ee/en/
+  country: Estonia
+  provenance_page: /ee_resources
+  last_checked: '2026-12-03'
+- resource_id: estonia-gdi-technical-documentation
+  include_in_library: true
+  record_status: Provisional
+  featured: false
+  title: "GDI Estonia technical documentation"
+  short_description: "Technical reference for the Estonian GDI node."
+  framework_topics:
+  - national-implementation
+  - technical-infrastructure
+  audiences:
+  - national-coordinators
+  - technical-implementers
+  resource_type: implementation-resource
+  source_or_publisher: GDI Estonia
+  resource_status: To be confirmed
+  access_url_1: https://gdi.ut.ee/en/technical/
+  country: Estonia
+  provenance_page: /ee_resources
+  last_checked: '2026-12-03'
+- resource_id: estonia-gdi-deployment-notes
+  include_in_library: true
+  record_status: Provisional
+  featured: false
+  title: "GDI Estonia deployment notes (December 2025, historical)"
+  short_description: "Deployment report documenting the Estonian node before its first release."
+  framework_topics:
+  - national-implementation
+  - technical-infrastructure
+  audiences:
+  - national-coordinators
+  - technical-implementers
+  resource_type: report
+  source_or_publisher: GDI Estonia
+  resource_status: Historical
+  access_url_1: https://gdi.ut.ee/en/technical/deployment-notes/
+  country: Estonia
+  provenance_page: /ee_resources
+  last_checked: '2026-12-03'
+- resource_id: germany-ghga
+  include_in_library: true
+  record_status: Provisional
+  featured: false
+  title: "German Human Genome-Phenome Archive (GHGA)"
+  short_description: "Entry point for the German national omics data infrastructure."
+  framework_topics:
+  - national-implementation
+  audiences:
+  - national-coordinators
+  resource_type: implementation-resource
+  source_or_publisher: GHGA
+  resource_status: To be confirmed
+  access_url_1: https://www.ghga.de/
+  country: Germany
+  provenance_page: /de_resources
+  last_checked: '2026-12-03'
+- resource_id: germany-ghga-training
+  include_in_library: true
+  record_status: Provisional
+  featured: false
+  title: "GHGA training resources"
+  short_description: "Training and learning materials from the German Human Genome-Phenome Archive."
+  framework_topics:
+  - national-implementation
+  audiences:
+  - national-coordinators
+  - technical-implementers
+  resource_type: training-resource
+  source_or_publisher: GHGA
+  resource_status: To be confirmed
+  access_url_1: https://www.ghga.de/resources/training
+  country: Germany
+  provenance_page: /de_resources
+  last_checked: '2026-12-03'
+- resource_id: germany-ghga-lectures
+  include_in_library: true
+  record_status: Provisional
+  featured: false
+  title: "GHGA lecture series"
+  short_description: "Scientific talks on data-driven biomedicine."
+  framework_topics:
+  - national-implementation
+  audiences:
+  - national-coordinators
+  - technical-implementers
+  resource_type: training-resource
+  source_or_publisher: GHGA
+  resource_status: To be confirmed
+  access_url_1: 'https://www.youtube.com/playlist?list=PLXMwmQxyLByXrAqR-HPve0SSc0E-YqK4b'
+  country: Germany
+  provenance_page: /de_resources
+  last_checked: '2026-12-03'
+- resource_id: germany-ghga-webinars
+  include_in_library: true
+  record_status: Provisional
+  featured: false
+  title: "GHGA webinars"
+  short_description: "Webinars from the GHGA Knowledge Series with de.NBI and ELIXIR Germany."
+  framework_topics:
+  - national-implementation
+  audiences:
+  - national-coordinators
+  - technical-implementers
+  resource_type: training-resource
+  source_or_publisher: GHGA
+  resource_status: To be confirmed
+  access_url_1: https://www.ghga.de/webinar
+  country: Germany
+  provenance_page: /de_resources
+  last_checked: '2026-12-03'
+- resource_id: germany-gdi-starter-kit
+  include_in_library: true
+  record_status: Provisional
+  featured: false
+  title: "GDI Starter Kit deployment notes for Germany"
+  short_description: "Deployment documentation for the German GDI node."
+  framework_topics:
+  - national-implementation
+  - technical-infrastructure
+  audiences:
+  - national-coordinators
+  - technical-implementers
+  resource_type: implementation-resource
+  source_or_publisher: GDI
+  resource_status: To be confirmed
+  access_url_1: https://github.com/GenomicDataInfrastructure/starter-kit-de-deployment-notes
+  country: Germany
+  provenance_page: /de_resources
+  last_checked: '2026-12-03'
+- resource_id: germany-ghga-patient-involvement
+  include_in_library: true
+  record_status: Provisional
+  featured: false
+  title: "GHGA patient involvement"
+  short_description: "Examples of patient involvement in GHGA governance and communication."
+  framework_topics:
+  - national-implementation
+  - legal-ethics-governance
+  audiences:
+  - national-coordinators
+  - policy-elsi-governance
+  resource_type: implementation-resource
+  source_or_publisher: GHGA
+  resource_status: To be confirmed
+  access_url_1: https://www.ghga.de/about-us/how-we-work/patient-engagement
+  country: Germany
+  provenance_page: /de_resources
+  last_checked: '2026-12-03'
+- resource_id: germany-ghga-consent-tools
+  include_in_library: true
+  record_status: Provisional
+  featured: false
+  title: "GHGA consent tools"
+  short_description: "Consent modules and a toolkit for assessing legacy consent forms."
+  framework_topics:
+  - national-implementation
+  - legal-ethics-governance
+  audiences:
+  - national-coordinators
+  - policy-elsi-governance
+  resource_type: tool
+  source_or_publisher: GHGA
+  resource_status: To be confirmed
+  access_url_1: https://www.ghga.de/resources/elsi-tools
+  country: Germany
+  provenance_page: /de_resources
+  last_checked: '2026-12-03'
+- resource_id: germany-ghga-legal-documents
+  include_in_library: true
+  record_status: Provisional
+  featured: false
+  title: "GHGA legal documents"
+  short_description: "GHGA legal and data protection documents for data submitters."
+  framework_topics:
+  - national-implementation
+  - legal-ethics-governance
+  audiences:
+  - national-coordinators
+  - policy-elsi-governance
+  resource_type: guidance
+  source_or_publisher: GHGA
+  resource_status: To be confirmed
+  access_url_1: https://www.ghga.de/datenportal/legal-documents
+  country: Germany
+  provenance_page: /de_resources
+  last_checked: '2026-12-03'

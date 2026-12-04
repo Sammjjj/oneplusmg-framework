@@ -1,6 +1,7 @@
 ---
 title: External Alignment
 sidebar: framework2
+hide_sidebar: false
 ---
 
 In order to fulfil the 1+MG ambition, the 1+MG Framework collects the recommendations and guidelines of EU experts to facilitate access to genomic, phenotypic and other types of data across borders. The 1+MG Framework therefore can be used by the European Health Data Space (EHDS) when tackling the access to genomic data for secondary use. Most processes, standards and reference implementations related to the management of genomic information could be used by 1+MG, EHDS and other initiatives and projects that would need to share access to genomic information across borders, ensuring technical interoperability.
@@ -63,8 +64,4 @@ The above table lists the stages of the TEHDAS Data Lifecycle (which encompases 
 There are some elements that fall outside of this mapping.  The TEHDAS Project Finalization stage is related to the disclosure of results, which currently falls outside of the scope of 1+MG’s technical recommendations, but there are some relevant ELSI policies, such as the forthcoming "Policy on incidental findings" and the "Policy for communication of general research results".  Additionally, there are some elements of the 1+MG Framework which fall outside of the TEHDAS Data Lifecycle including the <a href="{{ '/genomics-into-healthcare' | relative_url }}">Implementation of Genomics into Healthcare</a> resources (focused on supporting national efforts at using genomic data within personalised medicine) and the specific scientific <a href="{{ '/usecases' | relative_url }}">Use Case</a> resources.
 
 <br />
-**We are still working on the content for this page.** If you are interested in adding to the page, then:
 
-[Feel free to contribute](how_to_contribute){: class="btn btn-primary btn-lg rounded-pill"}
-
-This is a community-driven website, so contributions are welcome! You will, of course, be listed as a contributor on the page.

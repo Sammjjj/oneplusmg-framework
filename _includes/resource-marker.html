@@ -1,0 +1,18 @@
+{% comment %}
+Shared resource recommendation marker.
+Usage:
+  {% include resource-marker.html recommendation="Required" %}
+  {% include resource-marker.html recommendation=resource.framework_recommendation show_text=false %}
+Visible text defaults to true; marker shape is decorative, with an accessible
+text equivalent whether or not the visible text is displayed.
+Keep the HTML output on one line so it can be used inside Markdown headings.
+{% endcomment %}
+{%- assign recommendation = include.recommendation | default: "Informational" | strip | downcase -%}
+{%- if recommendation == "required" or recommendation == "recommended" or recommendation == "informational" -%}
+  {%- assign recommendation_label = recommendation | capitalize -%}
+  {%- assign label_class = "resource-recommendation__label" -%}
+  {%- if include.show_text == false -%}
+    {%- assign label_class = "visually-hidden" -%}
+  {%- endif -%}
+  <span class="resource-recommendation"><span class="resource-marker resource-marker--{{ recommendation }}" aria-hidden="true"></span><span class="{{ label_class }}">{{ recommendation_label }}</span></span>
+{%- endif -%}

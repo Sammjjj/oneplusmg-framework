@@ -1,6 +1,17 @@
 ---
-title: Editorial/Contribution guidelines
+title: Editorial and Contribution guidelines
+hide_sidebar: false
 ---
+
+<h2 id="contribution-methods">How to propose a change</h2>
+
+Email proposed changes to [framework@elixir-europe.org](mailto:framework@elixir-europe.org). Include:
+
+- The URL of the page you want to change, or the proposed title for a new page.
+- What you would change and why.
+- Any supporting references. If you would like to be credited, include the name you want us to use.
+
+The editorial team will review your proposal and contact you by email if they need more information.
 
 ## Content Types & Editorial Guidelines
 
@@ -23,21 +34,40 @@ The wider contributor community, i.e. members of the Nodes or National Mirror Gr
 
 <img src="{{ 'assets/img/1+mg-framework-editorial-guideline.png' | relative_url }}" class="m-2" style="max-width: 100%; max-height: 100%; vertical-align: middle" alt="Editorial guidelines" />
 
-## Contribution Methods
-
-* Github -
-Main submission method with Issue Tracking
-* Google Docs -
-Available for members not comfortable with Github. Editors track via a GitHub Issue.
-* Webform
-For minor edits/suggestions.  Minor edits, such as spelling changes, can be approved by the ELIXIR hub.  Anything submitted via this form which is deemed to be a genuine change to content will be re-submitted as a GitHub issue.
-
 ## Contributors
 
-The development of the inital version of the 1+MG Framework page was lead by the ELIXIR Hub based on the outpus from [1+MG](https://digital-strategy.ec.europa.eu/en/policies/1-million-genomes), [B1MG](https://b1mg-project.eu/), and [GDI](https://gdi.onemilliongenomes.eu/).  Please contact [framework@elixir-europe.org](mailto:framework@elixir-europe.org ) for any questions or comments.
+The ELIXIR Hub led development of the first version of the Framework, drawing on work from [1+MG](https://digital-strategy.ec.europa.eu/en/policies/1-million-genomes), [B1MG](https://b1mg-project.eu/), and [GDI](https://gdi.onemilliongenomes.eu/).
 
-[B1MG Participants](https://b1mg-project.eu/about/participants)<br />
-[GDI participants](https://gdi.onemilliongenomes.eu/about/participants)
+These credits were compiled from the Framework’s contributor records and repository history on 4 December 2026. GitHub handles are used where the repository records a handle. For corrections or additions, email [framework@elixir-europe.org](mailto:framework@elixir-europe.org).
+
+- Bert Droesbeke
+- chloemayeur
+- Deborah van Wyk
+- elixir-webmaster (shared account)
+- Eva Garcia Alvarez
+- Frederik Coppens
+- Hedi Peterson
+- Iris Van Dam
+- Jeroen Beliën
+- Juan Areans
+- Katharina Lauer
+- Laura Portell Silva
+- Liane Hughes
+- Luiz Gadelha
+- MarliesSaelaert
+- Martin Cook
+- Martti Tamm
+- Melissa Konopko
+- Patricia Palagi
+- Prithviraj Mitra
+- Rafael Andrade Buono
+- Raj
+- Romain David
+- Rudolf Wittner
+- Sam Jackson
+- Shona Cosgrove
+- Simone Leo
+- Stian Soiland-Reyes
 
 
 

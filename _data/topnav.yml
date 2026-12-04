@@ -1,5 +1,6 @@
 subitems:
-  - title: 1+MG Framework Foundations
+  - title: Framework Foundations
+    url: /framework-foundations
     subitems:
       - title: Legal, ethics and governance
         url: /governance-elsi
@@ -9,7 +10,8 @@ subitems:
         url: /data-metadata
       - title: Healthcare integration and sustainability
         url: /genomics-into-healthcare
-  - title: Applying the 1+MG Framework
+  - title: Framework application
+    url: /application-of-the-framework
     subitems:
       - title: Use cases
         url: /usecases
@@ -18,14 +20,19 @@ subitems:
       - title: National implementation
         url: /national-implementation
   - title: About
+    url: /about-the-framework
     subitems:
+      - title: 1+MG projects & timeline
+        url: /1mg-projects
       - title: How to use the Framework
-        url: /about-the-framework
+        url: /how-to-use-framework
       - title: Contact
         url: /contact
       - title: Accessibility
         url: /accessibility
       - title: Privacy
         url: /privacy
-  - title: Let's talk genomics
-    url: /lets-talk-genomics
+  - title: Resource Library
+    url: /resource-library
+  - title: Let's Talk Genomics
+    url: /lets-talk-genomics/

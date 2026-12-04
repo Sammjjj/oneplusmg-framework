@@ -9,10 +9,10 @@ layout: default
     {%- else %}
     <h1>{{ page.title }}
     {%- endif %}
-    {%- if site.theme_variables.github_buttons.position == "top" or site.theme_variables.github_buttons.position == nil %}
-    {% include github-buttons.html %}
-    {%- endif %}
     </h1>
+    {%- endif %}
+    {%- if page.show_resource_key == true %}
+    {% include resource-key.html %}
     {%- endif %}
     {%- if page.summary %}
     <div class="summary">{{page.summary}}</div>
@@ -29,10 +29,23 @@ layout: default
     {%- endif %}
     {% include affiliation-tiles-page.html %}
     {% include contributor-minitiles-page.html %}
-    {%- if site.theme_variables.github_buttons.position == "bottom" %}
-    <div id="github-buttons-wrapper" class="d-flex mt-5">
-    {% include github-buttons.html %}
-    </div>
-    {%- endif %}
 </main>
+
+{%- if page.hide_sidebar == false %}
+<script>
+    // The theme renders the mobile section menu closed with aria-expanded="true".
+    const sectionMenu = document.querySelector('.sidebar-collapse[aria-controls="side-nav"]');
+    const sectionNav = document.getElementById('side-nav');
+    if (sectionMenu && sectionNav) {
+        sectionMenu.setAttribute('aria-expanded', String(sectionNav.classList.contains('show')));
+        sectionMenu.setAttribute('aria-label', 'Section menu');
+        sectionMenu.firstChild.textContent = 'Section menu ';
+        const menuIcon = sectionMenu.querySelector('i');
+        if (menuIcon) {
+            menuIcon.removeAttribute('title');
+            menuIcon.setAttribute('aria-hidden', 'true');
+        }
+    }
+</script>
+{%- endif %}
 

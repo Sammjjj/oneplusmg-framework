@@ -1,5 +1,7 @@
 ---
 title: Privacy
+sidebar: about
+hide_sidebar: false
 ---
 
 This Privacy Policy explains what personal data is collected by the 1+MG Framework website.
@@ -29,12 +31,12 @@ See [Google Analytics cookies information](https://developers.google.com/analyti
 ## If you have concerns about your data
 We ask for your permission to set the cookie when you visit the site, but if you change your mind you can:
 
-* **Remove the cookie manually.** See the [Norton Security website](https://us.norton.com/internetsecurity-privacy-how-to-clear-cookies.html) for detailed instructions.
+* **Remove the cookie manually.** Use your browser’s cookie settings. For example, see [how to delete cookies in Chrome](https://support.google.com/chrome/answer/95647).
 * **Use a browser extension to stop the cookie**, such as [Google's Opt-out Browser Add-on](https://tools.google.com/dlpage/gaoptout).
 
 Please contact [framework@elixir-europe.org](mailto:framework@elixir-europe.org) if you have any queries concerning the data we may have.
 
-## Your GitHub information
-If you are a contributor to the site then you will be automatically listed as a contributor, with your profile picture (if you have one) and a link to your GitHub pages. If you would like to be removed from the contributor list then please contact [framework@elixir-europe.org](mailto:framework@elixir-europe.org).
+<span id="your-github-information"></span>
+## Contributor credits
 
-You may also want to see the [GitHub Privacy Statement](https://docs.github.com/en/github/site-policy/github-privacy-statement).
+The [contributor list]({{ '/editorial_guidelines' | relative_url }}#contributors) shows names or public handles from the Framework’s contributor records and repository history. To correct or remove your listing, contact [framework@elixir-europe.org](mailto:framework@elixir-europe.org).

@@ -1,5 +1,5 @@
 title: Contribute
-title_url: /how_to_contribute
+title_url: /editorial_guidelines
 subitems:
   - title: Guidelines
     subitems:
@@ -9,13 +9,5 @@ subitems:
         url: /style_guide
       - title: Copyright guidelines
         url: /copyright
-  - title: Ways to contribute
-    subitems:
-      - title: GitHub way
-        url: /github_way
-      - title: Google doc way
-        url: /google_doc_way
-      - title: Git way (advanced)
-        url: /working_with_git
   - title: Code of Conduct
     url: /code-of-conduct
