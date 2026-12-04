@@ -4,8 +4,9 @@ title: "GDPR"
 description: "Guidance on interpreting the GDPR for federated genomic data processing."
 permalink: "/elsi-gdpr"
 page_id: elsi-gdpr
-hide_sidebar: true
 toc: false
+sidebar: framework
+hide_sidebar: false
 ---
 
 [← Legal, ethics and governance]({{ '/governance-elsi' | relative_url }})

@@ -1,0 +1,9 @@
+---
+title: "Hungary resources"
+permalink: "/hu_resources"
+sitemap: false
+search_exclude: true
+no_robots: true
+---
+
+Find Hungary’s contribution in the [shared B1MG country flash talks]({{ '/national-implementation' | relative_url }}#shared-recordings).

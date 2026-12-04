@@ -4,7 +4,8 @@ title: 'Access management'
 description: 'Data access authorisation, identity management and standards for secure access.'
 permalink: "/access-management"
 page_id: access-management
-hide_sidebar: true
+sidebar: framework
+hide_sidebar: false
 ---
 
 [← Technical infrastructure]({{ '/technical-infrastructure' | relative_url }})
@@ -25,7 +26,7 @@ The Life Science Login enables researchers to use their home organisation creden
 ### [REMS](https://www.elixir-finland.org/en/aai-rems-2/) {% include resource-marker.html recommendation="Recommended" %}
 REMS (Resource Entitlement Management System), developed by CSC, is a tool that can be used to manage researchers’ access rights to bioinformatics databases. Through REMS, researchers can apply for access to research data, and the owners of the rights to the materials can process the received applications and manage access rights. Users log into REMS, for example, through the HAKA user identification system. After logging in, users can search for data resources.REMS transfers the application to the owner of the resource for approval and reports on the rights granted
 
-### [Authentication and Authorization Infrastructure](https://www.ga4gh.org/product/aai/) {% include resource-marker.html recommendation="Required" %} and [Passports](https://www.ga4gh.org/product/ga4gh-passports/) {% include resource-marker.html recommendation="Required" %}
+### [Authentication and Authorization Infrastructure](https://www.ga4gh.org/product/authorisation-and-authentication-infrastructure-aai/) {% include resource-marker.html recommendation="Required" %} and [Passports](https://www.ga4gh.org/product/passports/) {% include resource-marker.html recommendation="Required" %}
 The required Authentication and Authorisation Infrastructure (AAI) and Passport standards are defined by the GA4GH. These standards specify the way a user’s identity and access permissions can be distributed and understood across a federated network. The standards also allow a user to link multiple identities together.For example, the ELIXIR AAI conforms to the GA4GH AAI standard, and supports the GA4GH passport standard. This allows users who have an ELIXIR identity to link other identities to their ELIXIR identity. This allows individual nodes to maintain their own identity provider, if required, but still allows a user to use their ELIXIR identity to access authorised resources across a federated network. For example, a user can link their ELIXIR identity to an EGA identity, which would allow the user to access the Resource Entitlement Management System (REMS) hosted by CSC to administer user permissions using their ELIXIR identity, and then access the EGA using the same identity while internally the EGA identifies the user using the EGA account. The granularity of data access can be defined by the DAC depending on the ELSI requirements, for example data access can be granted to specific files, files associated with an individual, or to a cohort.
 
 ### [Report on federated data access scenarios](https://zenodo.org/records/8208439) 

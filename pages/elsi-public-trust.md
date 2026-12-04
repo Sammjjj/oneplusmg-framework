@@ -4,8 +4,9 @@ title: "Public trust and stakeholder engagement"
 description: "Analysis and recommendations for participation, engagement and public trust."
 permalink: "/elsi-public-trust"
 page_id: elsi-public-trust
-hide_sidebar: true
 toc: false
+sidebar: framework
+hide_sidebar: false
 ---
 
 [← Legal, ethics and governance]({{ '/governance-elsi' | relative_url }})

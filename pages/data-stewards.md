@@ -3,6 +3,9 @@ title: "Data Stewards"
 description: "Guidance for preparing, describing and responsibly managing genomic data"
 page_id: data-stewards
 permalink: "/data-stewards"
+sitemap: false
+search_exclude: true
+no_robots: true
 navigation_tiles:
   - title: "Data and metadata"
     description: "Explore data descriptions, metadata requirements and interoperability guidance."

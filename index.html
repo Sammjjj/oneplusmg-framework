@@ -1,16 +1,6 @@
 ---
 layout: none
-navigation_tiles:
-  - page_id: national-coordinators
-    image_url: /assets/img/section-icons/national-coordinators.svg
-  - page_id: technical-implementers
-    image_url: /assets/img/section-icons/technical-implementers.svg
-  - page_id: data-stewards
-    image_url: /assets/img/section-icons/data-stewards.svg
-  - page_id: policy-elsi-governance
-    image_url: /assets/img/section-icons/policy-elsi-governance.svg
-  - page_id: citizen-engagement
-    image_url: /assets/img/section-icons/citizen-engagement.svg
+permalink: /
 ---
 
 <!doctype html>
@@ -36,7 +26,7 @@ navigation_tiles:
 <div class="landingpage">
     <section class="p-45">
         <div class="container">
-            <h1 class="card-title pb-2 text-center pt-3"><a href="{{ '/framework-foundations' | relative_url }}" class="text-reset text-decoration-none">1+MG Framework Foundations</a></h1>
+            <h2 class="card-title pb-2 text-center pt-3"><a href="{{ '/framework-foundations' | relative_url }}" class="text-reset text-decoration-none">1+MG Framework Foundations</a></h2>
             <p class="text-center mb-5">Explore the governance, technical, data and healthcare foundations for secure genomic data sharing across Europe</p>
 
             {%- assign sidebar1 = site.data.sidebars[page.sidebar1] %}
@@ -65,7 +55,7 @@ navigation_tiles:
 <div class="landingpage bg-light">
     <section class="p-45">
         <div class="container">
-            <h1 class="card-title pb-2 text-center pt-3"><a href="{{ '/application-of-the-framework' | relative_url }}" class="text-reset text-decoration-none">Applying the 1+MG Framework</a></h1>
+            <h2 class="card-title pb-2 text-center pt-3"><a href="{{ '/application-of-the-framework' | relative_url }}" class="text-reset text-decoration-none">Framework application</a></h2>
             <p class="text-center mb-5">Design principles and real-world applications of the Framework across Europe</p>
 
             <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-4 pb-4">
@@ -92,45 +82,16 @@ navigation_tiles:
 <div class="landingpage">
     <section class="p-45">
         <div class="container">
-            <h1 class="card-title pb-2 text-center pt-3"><a href="{{ '/navigate-by-role' | relative_url }}" class="text-reset text-decoration-none">Navigate the framework by role</a></h1>
-            <p class="text-center mb-5">Find the guidance and resources most relevant to your role in the 1+MG initiative</p>
-
-            {% include page-navigation-tiles.html tiles=page.navigation_tiles five_column_grid=true %}
-
-            <div class="row g-4 pb-4">
-                <div class="col-12">
-                    <div class="card border bg-white h-100">
-                        <div class="card-body text-center">
-                            <a href="{{ '/navigate-by-role' | relative_url }}" class="stretched-link">
-                                <h3 class="card-title no-anchor text-primary">Explore how to navigate the framework by role here</h3>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-</div>
-
-<div class="landingpage bg-light">
-    <section class="p-45">
-        <div class="container">
-            <h1 class="card-title pb-2 text-center pt-3">Projects</h1>
+            <h2 class="card-title pb-2 text-center pt-3">Projects</h2>
             <p class="text-center mb-5">Explore the European projects supporting the development and implementation of the 1+MG vision</p>
 
-            <div class="row g-4 pb-4">
-                <div class="col-12">
-                    <div class="card border bg-white h-100">
-                        <div class="card-body text-center">
-                            <img src="{{ '/assets/img/section-icons/project-family.svg' | relative_url }}" class="card-img-top h-icon-5 mx-auto" alt="" aria-hidden="true">
-                            <a href="{{ '/1mg-projects' | relative_url }}" class="stretched-link">
-                                <h3 class="card-title no-anchor text-primary">1+MG Project Family</h3>
-                            </a>
-                            <p class="card-text">Explore the projects which have underpinned to the 1+MG Vision here</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
+            <ul class="row row-cols-2 row-cols-lg-4 g-4 list-unstyled text-center">
+                <li><a class="d-block p-2" href="https://b1mg-project.eu/"><img class="project-logo" src="{{ '/assets/img/b1mg-logo.png' | relative_url }}" alt="B1MG"></a></li>
+                <li><a class="d-block p-2" href="https://b1mgplus.onemilliongenomes.eu/"><img class="project-logo" src="{{ '/assets/img/project-b1mgplus.png' | relative_url }}" alt="B1MGplus"></a></li>
+                <li><a class="d-block p-2" href="https://gdi.onemilliongenomes.eu/"><img class="project-logo" src="{{ '/assets/img/project-gdi.png' | relative_url }}" alt="Genomic Data Infrastructure (GDI)"></a></li>
+                <li><a class="d-block p-2" href="https://genomeofeurope.eu/"><img class="project-logo" src="{{ '/assets/img/project-genome-of-europe.png' | relative_url }}" alt="Genome of Europe"></a></li>
+            </ul>
+            <p class="text-center"><a class="link-arrow" href="{{ '/1mg-projects' | relative_url }}">Explore the project timeline</a></p>
         </div>
     </section>
 </div>

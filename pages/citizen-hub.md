@@ -1,8 +1,9 @@
 ---
-title: "My DNA versus Our DNA (Citizen Hub)"
+title: "Let's Talk Genomics"
 permalink: "/citizen-hub"
+sitemap: false
+search_exclude: true
+no_robots: true
 ---
 
-<!-- New page created from the canonical MASTER page map.
-     Add/restructure page-specific narrative here.
-     Resource lists should be generated from central resource metadata. -->
+The citizen-facing genomics portal is available at [Let's Talk Genomics]({{ '/lets-talk-genomics/' | relative_url }}).

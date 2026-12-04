@@ -3,15 +3,9 @@ title: Healthcare integration and sustainability
 description: Genomic medicine implementation in healthcare systems, including maturity assessment, policy and health economics.
 permalink: "/genomics-into-healthcare"
 page_id: genomics-into-healthcare
-hide_sidebar: true
 toc: false
-navigation_tiles:
-  - page_id: maturity-model
-    anchor_id: maturity-level-model
-  - page_id: healthcare-policy-brief
-    anchor_id: policy-brief
-  - page_id: health-economic-outcomes-research
-    anchor_id: health-economic-outcomes-research
+sidebar: framework
+hide_sidebar: false
 ---
 
 The implementation of genomic medicine in healthcare systems will bring us closer to making personalised medicine a reality, with major socioeconomic benefits.
@@ -21,21 +15,24 @@ Implementation of genomics in healthcare is complex and requires adjustments in 
 
 Facilitating dialogue and cooperation among countries for capacity building and sharing of best practices is key to promoting equity in access to Personal Medicine across Europe.
 
-{% include page-navigation-tiles.html tiles=page.navigation_tiles %}
 
-<div class="healthcare-resources-full-width">
-  {% include resource-tiles_compact.html
-     resource_ids="b1mg-maturity-level-model-report,genomics-healthcare-key-issues-implementation,1mg-heor-summary-brief,b1mg-economic-models-methodology"
-  %}
-</div>
+<span id="maturity-level-model"></span>
+<span id="genomics-in-healthcare-maturity-level-model"></span>
+<span id="b1mg-maturity-level-model-report"></span>
+<span id="roadmap-and-guidance-tool"></span>
+See [Maturity Level Model]({{ '/maturity-model' | relative_url }}).
 
-<style>
-  .container.min-vh-100 { min-height: 0 !important; }
-  main#main.mb-5 { margin-bottom: 0 !important; padding-bottom: 20px; }
-  .healthcare-resources-full-width {
-    position: relative;
-    left: 50%;
-    width: 100vw;
-    transform: translateX(-50%);
-  }
-</style>
+<span id="policy-brief"></span>
+<span id="genomics-in-healthcare-key-issues-for-implementation-recommended"></span>
+<span id="country-visits-informational"></span>
+See [Healthcare policy brief]({{ '/healthcare-policy-brief' | relative_url }}).
+
+<span id="health-economic-outcomes-research"></span>
+<span id="1mg-heor-summary-brief"></span>
+<span id="1mg-heor-workshop-summary"></span>
+<span id="b1mg-economic-models-methodology"></span>
+See [Health economic outcomes research]({{ '/health-economic-outcomes-research' | relative_url }}).
+
+{% include resource-tiles_compact.html
+   resource_ids="b1mg-maturity-level-model-report,genomics-healthcare-key-issues-implementation,1mg-heor-summary-brief,b1mg-economic-models-methodology"
+%}

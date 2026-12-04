@@ -1,4 +1,4 @@
-<footer id="footer">
+<footer id="footer"{% unless page.url contains '/lets-talk-genomics' %} class="framework-footer"{% endunless %}>
     <div class="container py-1 py-4">
         <div class="row g-4 d-flex justify-content-between">
             {%- for column in site.data.footer.columns %}

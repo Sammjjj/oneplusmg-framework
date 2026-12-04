@@ -3,8 +3,9 @@ title: "Economics and sustainability"
 description: "Evidence on infrastructure costs and long-term financial sustainability."
 permalink: "/elsi-economics-sustainability"
 page_id: elsi-economics-sustainability
-hide_sidebar: true
 toc: false
+sidebar: framework
+hide_sidebar: false
 ---
 
 [← Legal, ethics and governance]({{ '/governance-elsi' | relative_url }})

@@ -4,7 +4,8 @@ title: 'Data processing'
 description: 'Portable workflows and secure federated data analysis.'
 permalink: "/data-processing"
 page_id: data-processing
-hide_sidebar: true
+sidebar: framework
+hide_sidebar: false
 ---
 
 [← Technical infrastructure]({{ '/technical-infrastructure' | relative_url }})

@@ -1,8 +1,9 @@
 ---
 title: "Minimal Metadata Model"
 permalink: "/minimal-metadata"
+sitemap: false
+search_exclude: true
+no_robots: true
 ---
 
-<!-- New page created from the canonical MASTER page map.
-     Add/restructure page-specific narrative here.
-     Resource lists should be generated from central resource metadata. -->
+See the [Minimal metadata model]({{ '/data-models-ontologies' | relative_url }}#minimal-metadata-model) in Data models, standards and ontologies.

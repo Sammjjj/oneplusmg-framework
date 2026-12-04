@@ -22,6 +22,10 @@ matomo_cookies: false
 
 theme_variables:
   theme_color: 004494
+  github_buttons:
+    edit_me: false
+    open_issue: false
+    history: false
   topnav:
     brand_logo: assets/img/logo.png
   fonts:
@@ -30,6 +34,40 @@ theme_variables:
 exclude:
   - README.md
   - .gitignore
+  # Retain superseded source files without publishing them or duplicating routes.
+  - pages/about/about-the-framework.md
+  - pages/about/contributors.md
+  - pages/about/editorial_board.md
+  - pages/about/events.md
+  - pages/about/news.md
+  - pages/citizen-hub/question-answer.md
+  - pages/citizen-hub/sample-accordion.md
+  - pages/citizen-hub/scroll-tab.md
+  - pages/citizen-hub/tabbed-content.md
+  - pages/contribute/github_way.md
+  - pages/contribute/google_doc_way.md
+  - pages/contribute/how_to_contribute.md
+  - pages/contribute/working_with_git.md
+  - pages/data-life-cycle.md
+  - pages/data-life-cycle
+  - pages/elsi.md
+  - pages/elsi-documents.md
+  - pages/healthcare-integration-sustainability.md
+  - pages/lets-talk-genomics/glossary.md
+  - pages/maturity-level.md
+  - pages/national-genomic-plans.md
+  - "pages/national-implementation/*.md"
+  - pages/sequencing-guidelines.md
+  - pages/sjtest.md
+  - pages/technical-architecture.md
+  - pages/technical-implementation.md
+  - pages/training-materials.md
+  - pages/usecases/TEMPLATE_your_usecase.md
+  - pages/your-domain.md
+  - pages/your-role.md
+  - pages/your-role
+  - test.html
+  - test1.html
 
 defaults:
   - scope:

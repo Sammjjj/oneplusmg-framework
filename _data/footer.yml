@@ -21,10 +21,8 @@ columns:
     children: 
       - url_text: Contact
         url: /contact
-      - url_text: GitHub
-        url: https://github.com/GenomicDataInfrastructure/oneplusmg-framework
       - url_text: Contribute
-        url: /editorial_guidelines
+        url: /editorial_guidelines#contribution-methods
   - type: image
     image_width: 80px
     width: 1

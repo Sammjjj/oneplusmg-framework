@@ -3,6 +3,9 @@ title: "Citizen Engagement"
 description: "Information and guidance for engaging citizens and building trust in genomic data sharing"
 page_id: citizen-engagement
 permalink: "/citizen-engagement"
+sitemap: false
+search_exclude: true
+no_robots: true
 navigation_tiles:
   - title: "Citizen Hub"
     description: "Start with accessible explanations of genomics and its implications for citizens."

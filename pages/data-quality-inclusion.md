@@ -4,7 +4,8 @@ title: "Data quality and inclusion"
 description: "Sequence data generation and quality requirements for WGS/WES data to be labelled as 1+MG compliant."
 permalink: "/data-quality-inclusion"
 page_id: data-quality-inclusion
-hide_sidebar: true
+sidebar: framework
+hide_sidebar: false
 ---
 
 [← Data and metadata]({{ '/data-metadata' | relative_url }})

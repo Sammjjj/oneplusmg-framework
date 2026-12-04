@@ -3,6 +3,9 @@ title: Navigate by Role
 description: Find guidance and resources relevant to your role in the 1+MG initiative
 page_id: navigate-by-role
 permalink: "/navigate-by-role"
+sitemap: false
+search_exclude: true
+no_robots: true
 navigation_tiles:
   - page_id: national-coordinators
     image_url: /assets/img/section-icons/national-coordinators.svg

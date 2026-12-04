@@ -3,8 +3,9 @@ title: "Maturity Level Model"
 description: "The Genomics in Healthcare Maturity Level Model and supporting guidance."
 permalink: "/maturity-model"
 page_id: maturity-model
-hide_sidebar: true
 toc: false
+sidebar: framework
+hide_sidebar: false
 ---
 
 [← Healthcare integration and sustainability]({{ '/genomics-into-healthcare' | relative_url }})

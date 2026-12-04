@@ -4,7 +4,8 @@ title: "Data models, standards and ontologies"
 description: "1+MG minimal data models for different use cases and recommendations on ontologies and data standards."
 permalink: "/data-models-ontologies"
 page_id: data-models-ontologies
-hide_sidebar: true
+sidebar: framework
+hide_sidebar: false
 ---
 
 [← Data and metadata]({{ '/data-metadata' | relative_url }})

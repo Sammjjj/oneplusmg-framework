@@ -3,8 +3,9 @@ title: "Health Economic Outcomes Research"
 description: "Health economics and outcomes research resources for genomic medicine implementation."
 permalink: "/health-economic-outcomes-research"
 page_id: health-economic-outcomes-research
-hide_sidebar: true
 toc: false
+sidebar: framework
+hide_sidebar: false
 ---
 
 [← Healthcare integration and sustainability]({{ '/genomics-into-healthcare' | relative_url }})

@@ -31,3 +31,21 @@ layout: default
     {% include contributor-minitiles-page.html %}
 </main>
 
+{%- if page.hide_sidebar == false %}
+<script>
+    // The theme renders the mobile section menu closed with aria-expanded="true".
+    const sectionMenu = document.querySelector('.sidebar-collapse[aria-controls="side-nav"]');
+    const sectionNav = document.getElementById('side-nav');
+    if (sectionMenu && sectionNav) {
+        sectionMenu.setAttribute('aria-expanded', String(sectionNav.classList.contains('show')));
+        sectionMenu.setAttribute('aria-label', 'Section menu');
+        sectionMenu.firstChild.textContent = 'Section menu ';
+        const menuIcon = sectionMenu.querySelector('i');
+        if (menuIcon) {
+            menuIcon.removeAttribute('title');
+            menuIcon.setAttribute('aria-hidden', 'true');
+        }
+    }
+</script>
+{%- endif %}
+

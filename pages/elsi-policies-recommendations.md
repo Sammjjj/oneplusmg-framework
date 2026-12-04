@@ -4,8 +4,9 @@ title: "Policies and recommendations"
 description: "Policy instruments, consent guidance and governance recommendations for genomic data sharing."
 permalink: "/elsi-policies-recommendations"
 page_id: elsi-policies-recommendations
-hide_sidebar: true
 toc: false
+sidebar: framework
+hide_sidebar: false
 ---
 
 [← Legal, ethics and governance]({{ '/governance-elsi' | relative_url }})
@@ -13,6 +14,7 @@ toc: false
 [Evaluation of the potential legal frameworks for the infrastructure](https://zenodo.org/records/8208479)
 * The establishment of a joint European genomic data infrastructure requires the establishment of a legal basis under Article 6 of the General Data Protection Regulation (GDPR) and a legitimation for processing health and genetic data for the processing within the infrastructure itself as well as for the stakeholders contributing personal data to it or using the personal data. We have identified the challenges related to the the three steps of 1) how to bring data into the 1+Million Genomes (1+MG) infrastructure, 2) how to  disclose data towards users, and 3)how to process data as a user, in particular where data use goes beyond research.
 
+<span id="policy-vulnerable-subjects"></span>
 [Policy for special (vulnerable) subjects and groups](https://zenodo.org/record/8279861) {% include resource-marker.html recommendation="Required" %}
 * Recommendations on how to consider the vulnerability and rights of special subjects such as children and special groups subject to vulnerability
 
@@ -22,9 +24,17 @@ toc: false
 [Policy for communication of general research results](https://zenodo.org/records/8279796) {% include resource-marker.html recommendation="Required" %}
 * Information of data subjects and the general public on outcome from research use 
 
+## Data access committees
+
+Data access committees review requests to use controlled genomic and associated data and assess whether the proposed use meets the conditions for access. Depending on the applicable arrangements, approved researchers may receive data securely or run approved analyses in a controlled environment without receiving a copy.
+
+The [GA4GH Data Access Committee Review Standards Toolkit](https://www.ga4gh.org/product/data-access-committee-review-standards-dacres-toolkit/) provides general guidance for committees. For the 1+MG policy context, see the Data Access and Governance Framework below. For the systems that support access requests, see [Access management]({{ '/access-management' | relative_url }}).
+
+<span id="data-access-and-governance-framework"></span>
 [Data Access and Governance Framework](https://zenodo.org/record/8411102) {% include resource-marker.html recommendation="Required" %}
 * This report lists a set of specifications and guidelines needed to allow efficient cross-border access and use of genomes for research in compliance with legal and ethical requirements. 
 
+<span id="transparency-and-consent-guidance"></span>
 [Transparency and consent guidance](https://zenodo.org/record/8279851) {% include resource-marker.html recommendation="Required" %}
 * Minimum standards and recommendations to be considered for information sheets and for obtaining consent for secondary use of data 
 

@@ -3,6 +3,9 @@ title: "Technical Implementers"
 description: "Guidance and resources for implementing interoperable genomic data infrastructure"
 page_id: technical-implementers
 permalink: "/technical-implementers"
+sitemap: false
+search_exclude: true
+no_robots: true
 navigation_tiles:
   - title: "Technical infrastructure"
     description: "Explore services, infrastructure components and technical implementation guidance."

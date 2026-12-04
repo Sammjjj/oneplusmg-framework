@@ -3,6 +3,8 @@ subitems:
     subitems:
       - title: About the Framework
         url: /about-the-framework
+      - title: 1+MG projects and timeline
+        url: /1mg-projects
       - title: How to use the Framework
         url: /how-to-use-framework
       - title: Contact

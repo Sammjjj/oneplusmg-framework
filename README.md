@@ -21,13 +21,7 @@ The 1+MG Framework is meant to provide a user friendly interface to navigate the
 
 The 1+MG Framework contribution is open to members of the 1+MG projects and members of the national mirror groups. The content of the material is developed in Markdown and a templating system (Jekyll) is used to format the Markdown pages and generate a website at (https://framework.onemilliongenomes.eu/).
 
-Do you want to help with this project? Please check out following pages for more information:
-
-* [How to contribute](https://framework.onemilliongenomes.eu/how_to_contribute)
-
-Do you wish to contact the editors of this project? Use [framework@elixir-europe.org](mailto:framework@elixir-europe.org )
-
-If you want to build the website locally, please have a look at our [tutorial](https://framework.onemilliongenomes.eu/working_with_git#the-advantage-of-working-locally-previewing-your-changes-through-your-web-browser).
+Email proposed changes to [framework@elixir-europe.org](mailto:framework@elixir-europe.org). Include the page URL, your proposed change, the reason for it, and any supporting references.
 
 ## Funding info
 

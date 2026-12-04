@@ -3,6 +3,9 @@ title: "National Coordinators"
 description: "Guidance for coordinating national participation and implementation of the 1+MG Framework"
 page_id: national-coordinators
 permalink: "/national-coordinators"
+sitemap: false
+search_exclude: true
+no_robots: true
 navigation_tiles:
   - title: "National implementation"
     description: "Follow the approaches used by countries to organise and implement the Framework."

@@ -4,7 +4,8 @@ title: 'Storage and interfaces'
 description: 'Federated data storage, file formats and interoperable interfaces.'
 permalink: "/storage-and-interfaces"
 page_id: storage-and-interfaces
-hide_sidebar: true
+sidebar: framework
+hide_sidebar: false
 ---
 
 [← Technical infrastructure]({{ '/technical-infrastructure' | relative_url }})
@@ -12,7 +13,7 @@ hide_sidebar: true
 
 Organisations store data and offer interfaces (APIs) following international standards that form the technically interoperable infrastructure backbone. Service building is assumed to leverage national and European investments in e-infrastructure capacities. Storage & interfaces need to provide techniques ensuring data privacy and confidentiality.
 
-### [Federated European Genome Archive (EGA)](https://web2.ega-archive.org/federated) Technologies {% include resource-marker.html recommendation="Recommended" %}
+### [Federated European Genome Archive (EGA)](https://ega-archive.org/about/projects-and-funders/federated-ega/) Technologies {% include resource-marker.html recommendation="Recommended" %}
 FEGA-based Technologies are used for the establishment of the 1+MG National Nodes that will store the genomic, phenotypic and the corresponding metada.
 
 ### [Phenopackets](https://www.ga4gh.org/product/phenopackets/) {% include resource-marker.html recommendation="Required" %}

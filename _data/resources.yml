@@ -664,7 +664,7 @@
   framework_recommendation: Required
   recommendation_basis: Labelled Required on the current 1+MG Framework site.
   resource_status: Current
-  access_url_1: https://www.ga4gh.org/product/beacon-api/
+  access_url_1: https://www.ga4gh.org/product/beacon/
   maintaining_organisation: Global Alliance for Genomics and Health (GA4GH)
 - resource_id: beacon-network
   include_in_library: true
@@ -776,7 +776,7 @@
   framework_recommendation: Required
   recommendation_basis: Labelled Required on the current 1+MG Framework site.
   resource_status: Current
-  access_url_1: https://www.ga4gh.org/product/refget/
+  access_url_1: https://www.ga4gh.org/product/refget-sequences/
   maintaining_organisation: GA4GH
 - resource_id: minimal-metadata-model
   include_in_library: true
@@ -792,7 +792,7 @@
   resource_type: data-model
   recommendation_basis: Listed on the current 1+MG Framework site without a recommendation badge; recommendation left blank.
   resource_status: Current
-  access_url_1: https://framework.onemilliongenomes.eu/data-models-ontologies#minimal-metadata-model
+  access_url_1: /data-models-ontologies#minimal-metadata-model
   maintaining_organisation: 1+MG WG3 and GDI Task 8.2 †
 - resource_id: mlm-user-guide
   include_in_library: true
@@ -1410,7 +1410,7 @@
   recommendation_basis: Labelled Required on the current 1+MG Framework site.
   source_or_publisher: GA4GH
   resource_status: Current
-  access_url_1: https://www.ga4gh.org/product/aai/
+  access_url_1: https://www.ga4gh.org/product/authorisation-and-authentication-infrastructure-aai/
   access_label_1: GA4GH product page
 - resource_id: ga4gh-passports
   include_in_library: true
@@ -1429,7 +1429,7 @@
   recommendation_basis: Labelled Required on the current 1+MG Framework site.
   source_or_publisher: GA4GH
   resource_status: Current
-  access_url_1: https://www.ga4gh.org/product/ga4gh-passports/
+  access_url_1: https://www.ga4gh.org/product/passports/
   access_label_1: GA4GH product page
 - resource_id: eu-eid
   include_in_library: true
@@ -1890,7 +1890,7 @@
   record_status: Provisional
   featured: false
   title: 'National Strategy for Accelerating Genetic and Genomic Medicine in Ireland'
-  short_description: 'Irish national strategy for accelerating genetic and genomic medicine.'
+  short_description: 'Irish national strategy for accelerating genetic and genomic medicine. The publisher PDF is currently unavailable.'
   framework_topics:
   - national-implementation
   - healthcare-integration
@@ -1900,18 +1900,18 @@
   resource_type: policy
   source_or_publisher: 'Health Service Executive (Ireland)'
   resource_status: To be confirmed
-  access_url_1: 'https://www.hse.ie/eng/about/who/strategic-programmes-office-overview/national-strategy-for-accelerating-genetic-and-genomic-medicine-in-ireland/national-strategy-for-accelerating-genetic-and-genomic-medicine-in-ireland.pdf'
-  access_label_1: 'National strategy (PDF)'
+  access_url_2: 'https://healthservice.hse.ie/staff/information-healthcare-workers/national-genetics-and-genomics/'
+  access_label_2: 'HSE contact details'
   country: 'Ireland'
   provenance_page: /national-genomic-plans
   review_flags:
-  - External link not independently verified
+  - Publisher PDF unavailable
 - resource_id: ireland-genetic-genomic-implementation-plan-2023
   include_in_library: true
   record_status: Provisional
   featured: false
   title: 'Genetic and Genomic Implementation Plan 2023'
-  short_description: 'Irish implementation plan associated with the national genetic and genomic medicine strategy.'
+  short_description: 'Irish implementation plan associated with the national genetic and genomic medicine strategy. The publisher PDF is currently unavailable.'
   framework_topics:
   - national-implementation
   - healthcare-integration
@@ -1921,12 +1921,12 @@
   resource_type: implementation-resource
   source_or_publisher: 'Health Service Executive (Ireland)'
   resource_status: To be confirmed
-  access_url_1: 'https://www.hse.ie/eng/about/who/strategic-programmes-office-overview/national-strategy-for-accelerating-genetic-and-genomic-medicine-in-ireland/genetic-and-genomic-implementation-plan.pdf'
-  access_label_1: 'Implementation plan (PDF)'
+  access_url_2: 'https://healthservice.hse.ie/staff/information-healthcare-workers/national-genetics-and-genomics/'
+  access_label_2: 'HSE contact details'
   country: 'Ireland'
   provenance_page: /national-genomic-plans
   review_flags:
-  - External link not independently verified
+  - Publisher PDF unavailable
 - resource_id: italy-national-genomic-plans-workshop-2024
   include_in_library: true
   record_status: Provisional

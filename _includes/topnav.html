@@ -24,7 +24,7 @@
                 data-bs-target="#navbarCollapse"
                 aria-controls="navbarCollapse"
                 aria-expanded="false"
-                aria-label="Toggle navigation"
+                aria-label="Main menu"
             >
                 <i title="navbar-toggler" class="fa-solid fa-bars"></i>
             </button>
@@ -69,30 +69,29 @@
                                 | first
                             -%}
 
-                                <div class="nav-link-group d-flex align-items-center">
-
-                                <a
-                                    class="nav-link ps-2 pe-1 {% if page.url == item.url or active_subitem %}active{% endif %}"
-                                    href="{{ item.url | relative_url }}"
-                                >
-                                    {{ item.title }}
-                                </a>
-
                                 <button
-                                    class="nav-dropdown-toggle btn btn-link p-1"
+                                    class="nav-link nav-dropdown-toggle border-0 bg-transparent ps-2 {% if page.url == item.url or active_subitem %}active{% endif %}"
                                     type="button"
                                     id="Dropdown{{ item.title | slugify }}"
                                     data-bs-toggle="dropdown"
                                     aria-expanded="false"
-                                    aria-label="Open {{ item.title }} menu"
                                 >
-                                    <span class="dropdown-toggle"></span>
+                                    <span>{{ item.title }}</span>
+                                    <span class="dropdown-toggle ms-1" aria-hidden="true"></span>
                                 </button>
 
                                 <ul
                                     class="dropdown-menu"
                                     aria-labelledby="Dropdown{{ item.title | slugify }}"
                                 >
+                                    <li>
+                                        <a
+                                            class="dropdown-item {% if page.url == item.url %}active{% endif %}"
+                                            href="{{ item.url | relative_url }}"
+                                        >
+                                            {{ item.title }} overview
+                                        </a>
+                                    </li>
                                     {%- for subitem in item.subitems -%}
                                     <li>
                                         {%- if subitem.hr -%}
@@ -117,8 +116,6 @@
                                     </li>
                                     {%- endfor -%}
                                 </ul>
-
-                                </div>
 
                         {%- elsif page.url == item.url or page.url contains item.url %}
 

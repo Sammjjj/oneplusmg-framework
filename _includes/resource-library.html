@@ -1,4 +1,4 @@
-{%- assign resources = site.data.resources -%}
+{%- assign resources = site.data.resources | concat: site.data.national_resource_additions | uniq: "resource_id" -%}
 {%- assign labels = site.data.resource_display_labels -%}
 
 <div id="resource-library" class="resource-library" data-resource-library>
@@ -113,9 +113,9 @@
         {%- assign rec_key = recommendation | downcase | strip | replace: " ", "-" -%}
         {%- assign topics = resource.framework_topics | join: "||" -%}
         {%- assign audiences = resource.audiences | join: "||" -%}
-        {%- assign source = resource.source_project | default: resource.publisher | default: "" -%}
+        {%- assign source = resource.source_project | default: resource.publisher | default: resource.source_or_publisher | default: "" -%}
         {%- assign rtype = resource.resource_type | default: "" -%}
-        {%- assign status = resource.status | default: "" -%}
+        {%- assign status = resource.status | default: resource.resource_status | default: "" -%}
         {%- assign description = resource.short_description | default: resource.description | default: "" -%}
         {%- assign type_label = labels.types[rtype] | default: rtype -%}
         {%- capture topic_labels -%}
@@ -139,6 +139,7 @@
         {%- endcapture -%}
 
         <tr
+          id="resource-{{ resource.resource_id | escape }}"
           data-resource-row
           data-title="{{ resource.title | escape }}"
           data-recommendation="{{ recommendation | escape }}"
@@ -156,7 +157,7 @@
           <td class="resource-library__resource-cell">
             <div class="resource-library__title">
               {%- if url1 %}
-                <a href="{{ url1 }}" target="_blank" rel="noopener">{{ resource.title }}</a>
+                <a href="{{ url1 | relative_url }}" target="_blank" rel="noopener">{{ resource.title }}</a>
               {%- else %}
                 {{ resource.title }}
               {%- endif %}
@@ -190,7 +191,7 @@
 
           <td class="resource-library__action-cell">
             {%- if url1 %}
-              <a class="btn btn-sm btn-outline-primary" href="{{ url1 }}" target="_blank" rel="noopener">
+              <a class="btn btn-sm btn-outline-primary" href="{{ url1 | relative_url }}" target="_blank" rel="noopener">
                 Open
               </a>
             {%- endif %}

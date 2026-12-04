@@ -10,7 +10,7 @@ subitems:
         url: /data-metadata
       - title: Healthcare integration and sustainability
         url: /genomics-into-healthcare
-  - title: Application of the Framework
+  - title: Framework application
     url: /application-of-the-framework
     subitems:
       - title: Use cases
@@ -19,10 +19,10 @@ subitems:
         url: /ehds-data-lifecycle
       - title: National implementation
         url: /national-implementation
-  - title: About the framework
+  - title: About
     url: /about-the-framework
     subitems:
-      - title: 1+MG Project Portfolio
+      - title: 1+MG projects & timeline
         url: /1mg-projects
       - title: How to use the Framework
         url: /how-to-use-framework
@@ -32,20 +32,7 @@ subitems:
         url: /accessibility
       - title: Privacy
         url: /privacy
-  - title: Navigate by Role
-    url: /navigate-by-role
-    subitems:
-      - title: National Coordination
-        url: /national-coordinators
-      - title: Technical Implementation
-        url: /technical-implementers
-      - title: Data Stewardship
-        url: /data-stewards
-      - title: Polcy, ElSI and governance
-        url: /policy-elsi-governance
-      - title: Citizen Engagement 
-        url: /citizen-engagement
   - title: Resource Library
     url: /resource-library
-  - title: Citizen Engagement
-    url: /lets-talk-genomics
+  - title: Let's Talk Genomics
+    url: /lets-talk-genomics/

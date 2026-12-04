@@ -3,6 +3,9 @@ title: "Policy, ELSI and Governance"
 description: "Guidance on the policy, ethical, legal and governance dimensions of the 1+MG Framework"
 page_id: policy-elsi-governance
 permalink: "/policy-elsi-governance"
+sitemap: false
+search_exclude: true
+no_robots: true
 navigation_tiles:
   - title: "Legal, ethics and governance"
     description: "Explore guidance on data governance, rights and responsible access."

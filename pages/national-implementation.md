@@ -2,38 +2,102 @@
 title: National implementation
 description: National implementation through the 1+MG National Mirror Groups (NMGs)
 sidebar: framework2
+hide_sidebar: false
 ---
-The 1+MG National Mirror Groups (NMGs) are the key instrument for implementing the 1+MG EU-level guidelines and recommendations presented in this framework across EU countries according to their national reality (learn more about NMGs <a href="https://zenodo.org/record/5018535">here<a>). 
 
-The National Implementations section of the 1+MG Framework is designed to be a place for the NMGs to share their progress, personalised resources and national technical implementations of the different aspects of the 1+MG Framework. This should help 1+MG NMGs to: 
-1) Onboard national players that could contribute data, provide services or request access to data
-2) Act as a resource for other countries to find exemplary solutions to their national challenges, sharing knowledge
+{% assign national_catalogue = site.data.resources | concat: site.data.national_resource_additions | uniq: "resource_id" %}
+
+The 1+MG National Mirror Groups (NMGs) help put the Framework into practice in their national contexts. They connect national organisations that contribute, manage or use genomic data and share examples that other countries can draw on.
 
 ## National Mirror Groups
 
-### [Guiding Principles and Best Practices](https://zenodo.org/records/10058201)
+- {% include catalogue-link.html resources=national_catalogue id="national-mirror-groups-overview" label="Overview of the National Mirror Groups" %}
+- <span id="guiding-principles-and-best-practices"></span>{% include catalogue-link.html resources=national_catalogue id="national-mirror-groups-guiding-principles" label="Guiding Principles and Best Practices" %}
+- <span id="description-of-national-mirror-groups-status-and-recommendations"></span>{% include catalogue-link.html resources=national_catalogue id="gdi-d1-10" label="Description of National Mirror Groups status and recommendations" %}
 
-The NMGs Contact points will play a key role in supporting national players and interacting with other NMGs to build capacity across 1+MG countries. Prototypical questions they could need to answer could be for national players: How can I engage with the initiative? How can I find data available? What do I need to share my data? How can I run my pipeline? How do I connect with my institute? For NMGs: How are you organised? How can I get access to your service implementation? Note that a helpdesk will be delivered as part of GDI to support NMGs contact points among other users and stakeholders.
+Browse the [Resource Library]({{ '/resource-library' | relative_url }}) for further reports and guidance.
 
-### [Description of National Mirror Groups status and recommendations](https://zenodo.org/records/14001481)
+<span id="national-implementations"></span>
+<span id="implementations-by-category"></span>
+<span id="implementations-by-country"></span>
+<span id="national-genomic-plans"></span>
+<span id="training-materials"></span>
+<span id="technical-implementations"></span>
+<span id="elsi-documents"></span>
 
-This deliverable presents the results of the first activities of National Mirror Group support of the GDI project. The activities are classified as follows: 1) Analysis of the NMG status in collaboration with ELIXIR and 2) Fostering participation and capacity-building actions. 
+## Resources by country
 
-## National implementations
+Find national plans, training, technical examples and resources on ethical, legal and societal issues (ELSI). The country list covers the resources currently available on the Framework site.
 
-The 1+MG Initiative and related projects provide technical and ELSI guidelines which can be adapted to local needs while maintaining harmonisation. Below are examples of how various countries have made these guidelines work within national contexts, found by both category and country:
+<span id="data-quality-and-inclusion"></span>
+For shared requirements across countries, see [Data quality and inclusion]({{ '/data-quality-inclusion' | relative_url }}).
 
-## Implementations by category
+### Belgium
 
-* ### <a href="{{'/training-materials' | relative_url}}">Training materials</a>
-* ### <a href="{{'/technical-implementation' | relative_url}}">Technical implementations</a>
-* ### <a href="{{'/elsi-documents' | relative_url}}">ELSI documents</a>
-* ### Data quality and inclusion
-* ### <a href="{{'/national-genomic-plans' | relative_url}}">National Genomic Plans</a>
+- **Plan or recording:** {% include catalogue-link.html resources=national_catalogue id="belgium-national-genomic-plans-workshop-2024" %}
 
-## Implementations by country
-{% include section-navigation-tiles-simple.html type="national-implementation" %}
+### Denmark
 
-To contribute your country’s Genomic Data Infrastructure’s solutions, please email [framework@elixir-europe.org](mailto:framework@elixir-europe.org) and include your country, a permanent, sharable link to your resource and the category or categories under which it fits.  If you are not the National Mirror Group lead for your country, please make sure you copy them into the email for approval.
+- **Plan or recording:** {% include catalogue-link.html resources=national_catalogue id="denmark-national-genomic-plans-workshop-2024" %}
+
+### Estonia
+
+- <span id="estonia-entry"></span>**Node:** {% include catalogue-link.html resources=national_catalogue id="estonia-gdi-node" %}
+- <span id="estonia-technical"></span>**Technical implementation:** {% include catalogue-link.html resources=national_catalogue id="estonia-gdi-technical-documentation" %}
+- **Technical implementation:** {% include catalogue-link.html resources=national_catalogue id="estonia-gdi-deployment-notes" %}
+- **Plan or recording:** {% include catalogue-link.html resources=national_catalogue id="b1mg-estonia-country-visit-2021" %}
+
+### Finland
+
+- **Plan or recording:** {% include catalogue-link.html resources=national_catalogue id="b1mg-finland-country-visit-2021" %}
+
+### France
+
+- **Plan or recording:** {% include catalogue-link.html resources=national_catalogue id="france-national-genomic-plans-workshop-2024" %}
+
+### Germany
+
+- <span id="germany-entry"></span>**Node:** {% include catalogue-link.html resources=national_catalogue id="germany-ghga" %}
+- <span id="germany-training"></span>**Training:** {% include catalogue-link.html resources=national_catalogue id="germany-ghga-training" %}, {% include catalogue-link.html resources=national_catalogue id="germany-ghga-lectures" label="lecture series" %} and {% include catalogue-link.html resources=national_catalogue id="germany-ghga-webinars" label="webinars" %}
+- <span id="germany-technical"></span>**Technical implementation:** {% include catalogue-link.html resources=national_catalogue id="germany-gdi-starter-kit" %}
+- <span id="germany-elsi"></span>**ELSI:** {% include catalogue-link.html resources=national_catalogue id="germany-ghga-patient-involvement" %}, {% include catalogue-link.html resources=national_catalogue id="germany-ghga-consent-tools" label="consent tools" %} and {% include catalogue-link.html resources=national_catalogue id="germany-ghga-legal-documents" label="legal documents" %}
+
+### Ireland
+
+- **Strategy:** {% include catalogue-link.html resources=national_catalogue id="ireland-national-strategy-genomic-medicine" %} (PDF unavailable)
+- **Implementation plan:** {% include catalogue-link.html resources=national_catalogue id="ireland-genetic-genomic-implementation-plan-2023" %} (PDF unavailable)
+- **Training:** {% include catalogue-link.html resources=national_catalogue id="ireland-genomics-training-collection" %}
+
+For enquiries about either document, contact the [HSE National Genetics and Genomics Office](https://healthservice.hse.ie/staff/information-healthcare-workers/national-genetics-and-genomics/).
+
+### Italy
+
+- **Plan or recording:** {% include catalogue-link.html resources=national_catalogue id="italy-national-genomic-plans-workshop-2024" %}
+
+### Luxembourg
+
+- **Technical implementation:** {% include catalogue-link.html resources=national_catalogue id="luxembourg-starter-kit-deployment-notes" %}
+
+### Netherlands
+
+- **ELSI:** {% include catalogue-link.html resources=national_catalogue id="netherlands-healthri-elsi-servicedesk" %}
+
+### Portugal
+
+- **Technical implementation:** {% include catalogue-link.html resources=national_catalogue id="portugal-starter-kit-implementation-notes" %}
+
+### Sweden
+
+- **Technical implementation:** {% include catalogue-link.html resources=national_catalogue id="sweden-starter-kit-deployment-notes" %}
+
+### United Kingdom
+
+- **Plan or recording:** {% include catalogue-link.html resources=national_catalogue id="b1mg-uk-country-visit-2021" %}
+
+<span id="country-visits-2021"></span>
+
+## Shared recordings
+
+- {% include catalogue-link.html resources=national_catalogue id="b1mg-country-visit-flash-talks-2021" %}. The playlist covers Belgium, Bulgaria, Denmark, Hungary, Latvia, Lithuania, Portugal, Spain and Sweden.
 
 

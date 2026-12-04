@@ -81,7 +81,7 @@ Explicit resources supplied directly:
                 {% endif %}
 
                 <div class="resource-tile__links mt-auto">
-                  <a href="{{ resource.access_url_1 }}"
+                  <a href="{{ resource.access_url_1 | relative_url }}"
                      target="_blank"
                      rel="noopener noreferrer"
                      class="stretched-link">
@@ -150,7 +150,7 @@ Explicit resources supplied directly:
               {% endif %}
 
               <div class="resource-tile__links mt-auto">
-                <a href="{{ resource.access_url_1 }}"
+                <a href="{{ resource.access_url_1 | relative_url }}"
                    target="_blank"
                    rel="noopener noreferrer"
                    class="stretched-link">

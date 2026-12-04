@@ -1,0 +1,9 @@
+{%- assign linked_resource = include.resources | where: "resource_id", include.id | first -%}
+{%- if linked_resource -%}
+  {%- assign linked_resource_label = include.label | default: linked_resource.title | escape -%}
+  {%- if linked_resource.access_url_1 -%}
+    <a href="{{ linked_resource.access_url_1 | relative_url | escape }}">{{ linked_resource_label }}</a>
+  {%- else -%}
+    {{ linked_resource_label }}
+  {%- endif -%}
+{%- endif -%}

@@ -4,8 +4,9 @@ title: "Policy Brief"
 description: "Policy recommendations and national examples for implementing genomics in healthcare."
 permalink: "/healthcare-policy-brief"
 page_id: healthcare-policy-brief
-hide_sidebar: true
 toc: false
+sidebar: framework
+hide_sidebar: false
 ---
 
 [← Healthcare integration and sustainability]({{ '/genomics-into-healthcare' | relative_url }})
